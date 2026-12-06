@@ -1,3 +1,6 @@
+// Entry for news-image-20261206: the image itself is drawn by build_image.py
+// (agent-written, 182 lines) from verified world news first reported on
+// Sunday, 6 December 2026; this program only copies that image to /output/entry.png.
 // A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
 // the program copies it to /output/entry.png. A starting point, not a winner: replace the image. The gate takes a
 // whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
